@@ -7,7 +7,7 @@
 
 ## Contributions
 
-11 projects, 24 contributions
+12 projects, 25 contributions
 
 <details>
 <summary><b><a href="https://github.com/mikro-orm/mikro-orm">mikro-orm/mikro-orm</a></b> (★ 9.3k): 8 merged, 2 closed</summary>
@@ -74,6 +74,12 @@
 <summary><b><a href="https://github.com/vial-kb/vial-qmk">vial-kb/vial-qmk</a></b> (★ 1.4k): 1 merged</summary>
 
 - [2023-06] Fix compile error when define constant mode ([#474](https://github.com/vial-kb/vial-qmk/pull/474)) (merged)
+
+</details>
+<details>
+<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 467): 1 open</summary>
+
+- [2026-12] feat(sessions): export the storage host of cookies from getAllCookies() ([#269](https://github.com/sqdshguy/wreq-js/pull/269)) (open)
 
 </details>
 <details>

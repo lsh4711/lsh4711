@@ -32,7 +32,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/qmk/qmk_firmware">qmk/qmk_firmware</a></b> (★ 20.8k): 2 merged</summary>
+<summary><b><a href="https://github.com/qmk/qmk_firmware">qmk/qmk_firmware</a></b> (★ 20.9k): 2 merged</summary>
 
 - [2025-04] Fix missing and extra commas in JSON schema ([#25057](https://github.com/qmk/qmk_firmware/pull/25057)) (merged)
 - [2025-03] Fix path typo related RP2040 ([#25069](https://github.com/qmk/qmk_firmware/pull/25069)) (merged)
@@ -77,7 +77,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 468): 1 closed</summary>
+<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 469): 1 closed</summary>
 
 - [2026-12] feat(sessions): export the storage host of cookies from getAllCookies() ([#269](https://github.com/sqdshguy/wreq-js/pull/269)) (closed)
 

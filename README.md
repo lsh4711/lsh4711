@@ -25,7 +25,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/microsoft/TypeScript">microsoft/TypeScript</a></b> (★ 112.0k): 1 merged, 1 open</summary>
+<summary><b><a href="https://github.com/microsoft/TypeScript">microsoft/TypeScript</a></b> (★ 112.1k): 1 merged, 1 open</summary>
 
 - [2026-09] Prevent getTypeAtLocation crash on type-only import clause ([#64468](https://github.com/microsoft/TypeScript/pull/64468)) (merged)
 - [2026-10] Clear auto-import specifier cache when module specifier preferences change ([#64821](https://github.com/microsoft/TypeScript/pull/64821)) (open)
@@ -77,7 +77,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 469): 1 closed</summary>
+<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 470): 1 closed</summary>
 
 - [2026-12] feat(sessions): export the storage host of cookies from getAllCookies() ([#269](https://github.com/sqdshguy/wreq-js/pull/269)) (closed)
 

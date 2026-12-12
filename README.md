@@ -25,7 +25,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/microsoft/TypeScript">microsoft/TypeScript</a></b> (★ 112.1k): 1 merged, 1 open</summary>
+<summary><b><a href="https://github.com/microsoft/TypeScript">microsoft/TypeScript</a></b> (★ 112.0k): 1 merged, 1 open</summary>
 
 - [2026-09] Prevent getTypeAtLocation crash on type-only import clause ([#64468](https://github.com/microsoft/TypeScript/pull/64468)) (merged)
 - [2026-10] Clear auto-import specifier cache when module specifier preferences change ([#64821](https://github.com/microsoft/TypeScript/pull/64821)) (open)
@@ -42,7 +42,7 @@
 <summary><b><a href="https://github.com/typescript-eslint/typescript-eslint">typescript-eslint/typescript-eslint</a></b> (★ 16.5k): 1 merged, 1 open</summary>
 
 - [2026-12] fix(eslint-plugin): [no-unnecessary-type-assertion] treat returned values of block-bodied functions as generic context ([#13082](https://github.com/typescript-eslint/typescript-eslint/pull/13082)) (merged)
-- [2026-10] fix(eslint-plugin): [no-unnecessary-type-assertion] don't treat mutually assignable signatures as unchanged ([#13084](https://github.com/typescript-eslint/typescript-eslint/pull/13084)) (open)
+- [2026-10] fix(eslint-plugin): [no-unnecessary-type-assertion] compare signatures when checking whether a function type changed ([#13084](https://github.com/typescript-eslint/typescript-eslint/pull/13084)) (open)
 
 </details>
 <details>
@@ -77,7 +77,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 470): 1 closed</summary>
+<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 471): 1 closed</summary>
 
 - [2026-12] feat(sessions): export the storage host of cookies from getAllCookies() ([#269](https://github.com/sqdshguy/wreq-js/pull/269)) (closed)
 

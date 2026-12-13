@@ -7,7 +7,7 @@
 
 ## Contributions
 
-12 projects, 25 contributions
+13 projects, 26 contributions
 
 <details>
 <summary><b><a href="https://github.com/mikro-orm/mikro-orm">mikro-orm/mikro-orm</a></b> (★ 9.3k): 8 merged, 2 closed</summary>
@@ -50,6 +50,12 @@
 
 - [2026-11] fix(compiler): use computed module resolution to detect esm projects ([#3714](https://github.com/nestjs/nest-cli/pull/3714)) (merged)
 - [2026-11] chore: run prettier on staged files ([#3715](https://github.com/nestjs/nest-cli/pull/3715)) (merged)
+
+</details>
+<details>
+<summary><b><a href="https://github.com/microsoft/vscode">microsoft/vscode</a></b> (★ 195.6k): 1 open</summary>
+
+- [2026-12] Git - keep the staged file mode when staging or unstaging selected ranges ([#353394](https://github.com/microsoft/vscode/pull/353394)) (open)
 
 </details>
 <details>

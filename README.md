@@ -39,10 +39,10 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/typescript-eslint/typescript-eslint">typescript-eslint/typescript-eslint</a></b> (★ 16.5k): 1 merged, 1 open</summary>
+<summary><b><a href="https://github.com/typescript-eslint/typescript-eslint">typescript-eslint/typescript-eslint</a></b> (★ 16.5k): 2 merged</summary>
 
 - [2026-12] fix(eslint-plugin): [no-unnecessary-type-assertion] treat returned values of block-bodied functions as generic context ([#13082](https://github.com/typescript-eslint/typescript-eslint/pull/13082)) (merged)
-- [2026-10] fix(eslint-plugin): [no-unnecessary-type-assertion] compare signatures when checking whether a function type changed ([#13084](https://github.com/typescript-eslint/typescript-eslint/pull/13084)) (open)
+- [2026-12] fix(eslint-plugin): [no-unnecessary-type-assertion] compare signatures when checking whether a function type changed ([#13084](https://github.com/typescript-eslint/typescript-eslint/pull/13084)) (merged)
 
 </details>
 <details>
@@ -65,7 +65,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/watchexec/watchexec">watchexec/watchexec</a></b> (★ 7.5k): 1 merged</summary>
+<summary><b><a href="https://github.com/watchexec/watchexec">watchexec/watchexec</a></b> (★ 7.4k): 1 merged</summary>
 
 - [2026-09] fix(fs): infer file type of removed paths from the event kind ([#1130](https://github.com/watchexec/watchexec/pull/1130)) (merged)
 

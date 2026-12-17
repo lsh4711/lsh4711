@@ -53,13 +53,13 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/microsoft/vscode">microsoft/vscode</a></b> (★ 194.4k): 1 open</summary>
+<summary><b><a href="https://github.com/microsoft/vscode">microsoft/vscode</a></b> (★ 194.5k): 1 open</summary>
 
 - [2026-12] Git - keep the staged file mode when staging or unstaging selected ranges ([#353394](https://github.com/microsoft/vscode/pull/353394)) (open)
 
 </details>
 <details>
-<summary><b><a href="https://github.com/llvm/llvm-project">llvm/llvm-project</a></b> (★ 41.8k): 1 merged</summary>
+<summary><b><a href="https://github.com/llvm/llvm-project">llvm/llvm-project</a></b> (★ 41.9k): 1 merged</summary>
 
 - [2026-11] [clang] Fix crash on __builtin_addressof of an overload set ([#235313](https://github.com/llvm/llvm-project/pull/235313)) (merged)
 

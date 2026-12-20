@@ -83,7 +83,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 476): 1 closed</summary>
+<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 477): 1 closed</summary>
 
 - [2026-12] feat(sessions): export the storage host of cookies from getAllCookies() ([#269](https://github.com/sqdshguy/wreq-js/pull/269)) (closed)
 

@@ -25,7 +25,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/microsoft/TypeScript">microsoft/TypeScript</a></b> (★ 112.1k): 2 merged</summary>
+<summary><b><a href="https://github.com/microsoft/TypeScript">microsoft/TypeScript</a></b> (★ 112.2k): 2 merged</summary>
 
 - [2026-09] Prevent getTypeAtLocation crash on type-only import clause ([#64468](https://github.com/microsoft/TypeScript/pull/64468)) (merged)
 - [2026-12] Clear auto-import specifier cache when module specifier preferences change ([#64821](https://github.com/microsoft/TypeScript/pull/64821)) (merged)
@@ -59,7 +59,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/llvm/llvm-project">llvm/llvm-project</a></b> (★ 41.9k): 1 merged</summary>
+<summary><b><a href="https://github.com/llvm/llvm-project">llvm/llvm-project</a></b> (★ 42.0k): 1 merged</summary>
 
 - [2026-11] [clang] Fix crash on __builtin_addressof of an overload set ([#235313](https://github.com/llvm/llvm-project/pull/235313)) (merged)
 

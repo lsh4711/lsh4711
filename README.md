@@ -53,7 +53,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/microsoft/vscode">microsoft/vscode</a></b> (★ 194.6k): 1 open</summary>
+<summary><b><a href="https://github.com/microsoft/vscode">microsoft/vscode</a></b> (★ 194.7k): 1 open</summary>
 
 - [2026-12] Git - keep the staged file mode when staging or unstaging selected ranges ([#353394](https://github.com/microsoft/vscode/pull/353394)) (open)
 

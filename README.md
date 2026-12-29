@@ -7,7 +7,7 @@
 
 ## Contributions
 
-13 projects, 26 contributions
+13 projects, 27 contributions
 
 <details>
 <summary><b><a href="https://github.com/mikro-orm/mikro-orm">mikro-orm/mikro-orm</a></b> (★ 9.3k): 8 merged, 2 closed</summary>
@@ -25,10 +25,11 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/microsoft/TypeScript">microsoft/TypeScript</a></b> (★ 112.2k): 2 merged</summary>
+<summary><b><a href="https://github.com/microsoft/TypeScript">microsoft/TypeScript</a></b> (★ 112.3k): 2 merged, 1 open</summary>
 
 - [2026-09] Prevent getTypeAtLocation crash on type-only import clause ([#64468](https://github.com/microsoft/TypeScript/pull/64468)) (merged)
 - [2026-12] Clear auto-import specifier cache when module specifier preferences change ([#64821](https://github.com/microsoft/TypeScript/pull/64821)) (merged)
+- [2026-12] Support per-file settings in the language server ([#66093](https://github.com/microsoft/TypeScript/pull/66093)) (open)
 
 </details>
 <details>

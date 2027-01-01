@@ -66,7 +66,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/watchexec/watchexec">watchexec/watchexec</a></b> (★ 7.4k): 1 merged</summary>
+<summary><b><a href="https://github.com/watchexec/watchexec">watchexec/watchexec</a></b> (★ 7.5k): 1 merged</summary>
 
 - [2026-09] fix(fs): infer file type of removed paths from the event kind ([#1130](https://github.com/watchexec/watchexec/pull/1130)) (merged)
 
@@ -84,7 +84,7 @@
 
 </details>
 <details>
-<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 479): 1 closed</summary>
+<summary><b><a href="https://github.com/sqdshguy/wreq-js">sqdshguy/wreq-js</a></b> (★ 480): 1 closed</summary>
 
 - [2026-12] feat(sessions): export the storage host of cookies from getAllCookies() ([#269](https://github.com/sqdshguy/wreq-js/pull/269)) (closed)
 
